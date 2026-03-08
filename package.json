@@ -1,0 +1,27 @@
+{
+  "name": "@mammals-at-work/voice-4-llms",
+  "version": "0.1.0",
+  "description": "CLI wrapper that pulls and runs the mammals-at-work/voice-4-llms Docker image.",
+  "license": "MIT",
+  "type": "commonjs",
+  "bin": {
+    "voice-4-llms": "./bin/voice-4-llms.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node ./test/cli.test.js"
+  },
+  "keywords": [
+    "docker",
+    "voice",
+    "llm",
+    "cli"
+  ],
+  "engines": {
+    "node": ">=18"
+  }
+}
